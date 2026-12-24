@@ -76,7 +76,7 @@ Tested on PCSX2 only, not on a real PS2.
 
 ### Credits
 
-* Translation and patch: **ChefBanXIII**, made with the help of Claude (Anthropic's AI)
+* Translation and patch: **[ChefBanXIII](https://github.com/ChefbanXIII)**, made with the help of Claude (Anthropic's AI)
 
 Evangelion: Jo © khara, © GAINAX, © 2009 Namco Bandai Games. This is a free fan translation, not affiliated with Bandai Namco or khara. **This repository contains no game data**: never share the ISO, and requests for it will be closed.
 
@@ -154,6 +154,6 @@ Testé uniquement sur PCSX2, pas sur une vraie PS2.
 
 ### Crédits
 
-* Traduction et patch : **ChefBanXIII**, réalisés avec l'aide de Claude (l'IA d'Anthropic)
+* Traduction et patch : **[ChefBanXIII](https://github.com/ChefbanXIII)**, réalisés avec l'aide de Claude (l'IA d'Anthropic)
 
 Evangelion: Jo © khara, © GAINAX, © 2009 Namco Bandai Games. Traduction de fan gratuite, sans lien avec Bandai Namco ni khara. **Ce dépôt ne contient aucune donnée du jeu** : ne partage jamais l'ISO, les demandes en ce sens seront fermées.
