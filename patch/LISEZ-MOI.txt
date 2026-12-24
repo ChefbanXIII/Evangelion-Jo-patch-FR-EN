@@ -1,0 +1,67 @@
+Evangelion: Jo (PS2, SLPS-25932) – Patch de traduction française
+==================================================================
+Patch réalisé par ChefBanXIII.
+
+Ce patch traduit en français les textes du jeu :
+- scénario, conversations du quotidien et appellations ;
+- menus, fiches, écrans de chargement, missions et tutoriels ;
+- titres d'épisodes, cartons et crédits ;
+- messages de la carte mémoire ;
+- sous-titres ajoutés aux cinématiques 3D (lancement des Eva, combats…),
+  qui n'en avaient pas dans la version japonaise ;
+- sous-titres ajoutés aux annonces radio en combat (« Ici l'Unité-01 »,
+  « Immeuble d'alimentation détruit ! »…), muettes à l'écran à l'origine.
+
+Les voix restent en japonais, sous-titrées en français.
+
+
+1. Ce qu'il vous faut
+---------------------
+L'ISO japonaise d'origine du jeu, non modifiée :
+  Nom habituel : Evangelion - Jo (Japan).iso
+  Taille       : 1 254 031 360 octets
+  MD5          : d2295393df3d9b1003ff2d69c323a1dc
+  SHA-1        : 43cbf43c88ea72d19a62f3c3bc1578f90e2a85b0
+
+Le patch ne fonctionne pas avec une autre version (ISO déjà patchée,
+image compressée en .chd ou .cso, etc.). Décompressez-la d'abord en .iso.
+
+
+2. Appliquer le patch
+---------------------
+Windows : utilisez « Delta Patcher » ou « xdelta UI ».
+  - Fichier source / original : Evangelion - Jo (Japan).iso
+  - Patch : Evangelion_Jo_fr.xdelta
+  - Cliquez sur « Apply patch » / « Patch ».
+
+Linux / macOS (en ligne de commande) :
+  xdelta3 -d -s "Evangelion - Jo (Japan).iso" Evangelion_Jo_fr.xdelta Evangelion_Jo_FR.iso
+
+ISO obtenue :
+  Evangelion_Jo_FR.iso – MD5 118e988866b4cb1c0f1686be0093684b
+
+
+3. Jouer
+--------
+Sur émulateur (PCSX2), ou sur console avec votre propre méthode de
+lancement de sauvegardes. La traduction a été testée sur PCSX2.
+
+
+4. Limites connues
+------------------
+- Les images tirées de l'anime (galerie, transitions) gardent leur
+  texte japonais d'origine, ainsi que les petites icônes en kanji des
+  bâtiments sur la carte et les captures d'écran des tutoriels.
+- En combat, les sous-titres radio longs passent par-dessus le portrait
+  et les jauges, comme dans la version japonaise.
+
+
+5. Termes
+---------
+La traduction suit les termes officiels français d'Evangelion :
+Unité-01, Ange, Champ AT, Troisième Enfant, NERV, Geofront…
+Les noms des personnes dans les crédits restent ceux de la version japonaise.
+
+Le jeu original est la propriété de ses ayants droit (Bandai Namco,
+khara). Ce patch est une traduction de fan, gratuite. Il ne contient
+aucune donnée du jeu et ne doit jamais être distribué avec l'ISO.

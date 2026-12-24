@@ -1,0 +1,23 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: check patches
+        run: md5sum patch/*.xdelta
+      - name: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          # the release may already exist when it was created from the GitHub page
+          gh release view "$TAG" || gh release create "$TAG" --title "Evangelion: Jo – Patch EN/FR $TAG" --notes-file RELEASE_NOTES.md
+          gh release edit "$TAG" --notes-file RELEASE_NOTES.md --latest
+          gh release upload "$TAG" patch/Evangelion_Jo_fr.xdelta patch/Evangelion_Jo_en.xdelta patch/LISEZ-MOI.txt patch/README_EN.txt --clobber
