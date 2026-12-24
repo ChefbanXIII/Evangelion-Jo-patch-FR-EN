@@ -1,0 +1,7 @@
+# never commit game data
+*.iso
+*.bin
+*.chd
+*.cso
+*.img
+*.xdelta
