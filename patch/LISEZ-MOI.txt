@@ -38,7 +38,7 @@ Linux / macOS (en ligne de commande) :
   xdelta3 -d -s "Evangelion - Jo (Japan).iso" Evangelion_Jo_fr.xdelta Evangelion_Jo_FR.iso
 
 ISO obtenue :
-  Evangelion_Jo_FR.iso – MD5 118e988866b4cb1c0f1686be0093684b
+  Evangelion_Jo_FR.iso – MD5 fcb2dacd363407b2ff65ac4ea4d4f323
 
 
 3. Jouer

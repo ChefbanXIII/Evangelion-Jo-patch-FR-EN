@@ -23,7 +23,7 @@ English and French translation patches for **Evangelion: Jo** (ヱヴァンゲ�
 
 ### Status
 
-**Version 1.0: complete.**
+**Version 1.0.1: complete.**
 
 The whole game is translated, in English or in French. Both patches were tested on PCSX2. Some mistakes may still be left: if you find one, please open an issue.
 
@@ -64,8 +64,8 @@ Command line: `xdelta3 -d -s "Evangelion - Jo (Japan).iso" Evangelion_Jo_en.xdel
 
 | Patched ISO | MD5 |
 |---|---|
-| `Evangelion_Jo_EN.iso` | `37b732f6e579b75ecbacc9719f37185a` |
-| `Evangelion_Jo_FR.iso` | `118e988866b4cb1c0f1686be0093684b` |
+| `Evangelion_Jo_EN.iso` | `d429b376a5cc1ded6af5cbdb8b0c3755` |
+| `Evangelion_Jo_FR.iso` | `fcb2dacd363407b2ff65ac4ea4d4f323` |
 
 Tested on PCSX2 only, not on a real PS2.
 
@@ -101,7 +101,7 @@ Patchs de traduction anglaise et française pour **Evangelion: Jo** (ヱヴァ�
 
 ### État
 
-**Version 1.0 : terminée.**
+**Version 1.0.1 : terminée.**
 
 Tout le jeu est traduit, en anglais ou en français. Les deux patchs ont été testés sur PCSX2. Il peut rester des erreurs : si tu en trouves une, ouvre une issue.
 
@@ -142,8 +142,8 @@ En ligne de commande : `xdelta3 -d -s "Evangelion - Jo (Japan).iso" Evangelion_J
 
 | ISO patchée | MD5 |
 |---|---|
-| `Evangelion_Jo_FR.iso` | `118e988866b4cb1c0f1686be0093684b` |
-| `Evangelion_Jo_EN.iso` | `37b732f6e579b75ecbacc9719f37185a` |
+| `Evangelion_Jo_FR.iso` | `fcb2dacd363407b2ff65ac4ea4d4f323` |
+| `Evangelion_Jo_EN.iso` | `d429b376a5cc1ded6af5cbdb8b0c3755` |
 
 Testé uniquement sur PCSX2, pas sur une vraie PS2.
 
